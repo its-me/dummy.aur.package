@@ -1,11 +1,11 @@
 pkgbase = package
 	pkgdesc = Dummy package used to exercise the aur-workflow CI/publish pipeline (tracks tagged releases)
-	pkgver = 0.5.2
+	pkgver = 0.5.3
 	pkgrel = 1
 	url = https://github.com/its-me/dummy.releases
 	arch = any
 	license = MIT
-	source = dummy.releases-0.5.2.tar.gz::https://github.com/its-me/dummy.releases/archive/refs/tags/v0.5.2.tar.gz
-	sha256sums = 92c7bae975720d4fb8e406048180381006c59b777f5015ad1669cdfe4da625fd
+	source = dummy.releases-0.5.3.tar.gz::https://github.com/its-me/dummy.releases/archive/refs/tags/v0.5.3.tar.gz
+	sha256sums = b126d9a9831f246a2d921f2a78818e117cff0d73113dcd20adc4b8d1cb97d84d
 
 pkgname = package
